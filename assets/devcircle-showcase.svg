@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 218" width="840" height="218" role="img" aria-labelledby="title">
+  <title id="title">DevCircle project: events, projects and starter tracks</title>
+  <defs>
+    <linearGradient id="bg"><stop stop-color="#101E37"/><stop offset="1" stop-color="#124650"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0v24" fill="none" stroke="#8DEAD9" opacity=".18"/>
+    </pattern>
+    <clipPath id="round"><rect width="840" height="218" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="840" height="218" fill="url(#bg)"/>
+    <path d="M570 0H840V218H476Z" fill="url(#grid)"/>
+    <circle cx="722" cy="109" r="80" fill="#143843" stroke="#4AD4BB" stroke-opacity=".46"/>
+    <circle cx="722" cy="109" r="61" fill="none" stroke="#4AD4BB" stroke-opacity=".22"/>
+    <path d="m700 89-21 20 21 20m43-40 21 20-21 20m-10-53-22 66" stroke="#89F4DA" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <g font-family="system-ui, sans-serif">
+      <text x="40" y="57" fill="#89F4DA" font-size="20" font-weight="700" letter-spacing="2">PROJECT SHOWCASE</text>
+      <text x="38" y="123" fill="#F4FAFF" font-size="61" font-weight="800">DevCircle</text>
+      <text x="40" y="171" fill="#D7EBF6" font-size="26">Events, projects and starter tracks</text>
+    </g>
+    <rect x="1" y="1" width="838" height="216" rx="21" fill="none" stroke="#3C6773" stroke-width="2"/>
+  </g>
+</svg>
